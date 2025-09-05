@@ -1,22 +1,43 @@
-import Image from "next/image";
-import { Geist, Geist_Mono } from "next/font/google";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import Layout from "@/components/Layout/Layout";
+import Main from "@/components/Main/Main";
+import Footer from "@/components/Footer/Footer";
 
-export default function Home() {
+// import '@/styles/app.scss'
+
+
+export default function HomePage() {
+  // var fs = require('fs')
+  // var http = require('http')
+
+  // var server = http.createServer(function(req, res) {
+  //   if(req.url === '/' || req.url === '/') {
+  //    res.writeHead(200, {'Content-Type': 'text/html'});
+  //    fs.createReadStream(__dirname + '/index.tsx').pipe(res);
+  //   } else if(req.url === 'Basket') {
+  //    res.writeHead(200, {'Content-Type': 'text/html'});
+  //    fs.createReadStream(__dirname + '/Basket.tsx').pipe(res);
+  //   } else if(req.url === '/Carzina') {
+  //    var users = [{name: 'John', age: 27}, {name: 'David', age: 37}];
+  //    res.writeHead(200, {'Content-Type': 'Carzina.tsx'});
+  //    res.end(JSON.stringify(users));
+  //   } else {
+  //    res.writeHead(404, {'Content-Type': 'text/html'});
+  //    fs.createReadStream(__dirname + '/404.html').pipe(res);
+  //   }
+  // });
+
+ 
+
+
   return (
-    <div
-      className={`${geistSans.className} ${geistMono.className} font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20`}
-    >
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
+    <div className='wrapper'>
+      {/* <main className={styles.main}> */}
+        <Layout />
+        <Main />
+        <Footer />
+      {/* <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
         <Image
           className="dark:invert"
           src="/next.svg"
@@ -109,7 +130,7 @@ export default function Home() {
           />
           Go to nextjs.org →
         </a>
-      </footer>
+      </footer> */}
     </div>
   );
 }

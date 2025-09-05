@@ -1,0 +1,45 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 116px;
+    top: 0;
+    position: sticky;
+    z-index: 10;
+}
+.header__logo-booksHop{
+    cursor: pointer;
+}
+.header__nav-mobil{
+    display: none;
+}
+.header__nav-ul,
+.header__icon{
+    display: flex;
+    justify-content: space-between;
+    column-gap: 2.5rem;
+    cursor: pointer;
+}
+.header__icon-quantity{
+    text-align: center;
+    width: 13px;
+    height: 13px;
+    margin-top: -8px;
+    margin-left: 4px;
+    position: absolute;
+    background: red;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: 10px;
+    text-transform: capitalize;
+    color: #fff;
+    /* display: none; */
+}
+.header__nav-link{
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #5c6a79;
+    cursor: pointer;
+}
