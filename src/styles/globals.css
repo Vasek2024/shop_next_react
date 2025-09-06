@@ -456,6 +456,12 @@ color: #fff;
   font-size: 8px;
   text-transform: uppercase;
   color: #4c3db2;
+  cursor: pointer;
+  border: 1px solid #4c3db2;
+}
+.btn:hover{
+color: #5c6a79;
+border: 1px solid #eeedf5;
 }
 .main__description-h3{
   margin-bottom: 4px;

@@ -1,10 +1,14 @@
 
-import Image from "next/image";
+// import Image from "next/image";
 import Slider from "../slider/Slider";
+import ProductCard from "../ProductCard/ProductCard"
 
 const Main = () => {
 
+
+
     return ( 
+        <>
         <main className="main">
 
             <Slider autoSlide = {true} />
@@ -31,10 +35,15 @@ const Main = () => {
                     </ul>
                 </nav>
             </aside>
+
+            <article className="main__article">
+                <ProductCard />
+            </article>
         </main>
-        // <div className="article__btn">
-        //     <button  className="article__btn-new btn" type="button">Load more</button>
-        // </div>
+        <div className="article__btn">
+            <button  className="article__btn-new btn" type="button">Load more</button>
+        </div>
+        </>
      );
 }
  

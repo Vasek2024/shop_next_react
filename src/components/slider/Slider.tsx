@@ -76,7 +76,7 @@ const next = () => setSlideIndex((slideIndex) => (slideIndex === 3 ? 1 : slideIn
 
       {/* Блок с кнопками */}
       <div className="container__dots">
-        {Array.from({length: 3}).map((item, index) => (
+        {Array.from({length: images.length}).map((item, index) => (
           <div
             onClick={() => moveDot(index + 1)}
             key={index}
@@ -86,6 +86,7 @@ const next = () => setSlideIndex((slideIndex) => (slideIndex === 3 ? 1 : slideIn
       </div>
       
     </div>
+    
   );
 };
 export default Slider;
