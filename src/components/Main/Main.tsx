@@ -3,9 +3,7 @@
 import Slider from "../slider/Slider";
 import ProductCard from "../ProductCard/ProductCard"
 
-const Main = () => {
-
-
+const Main = ({book}) => {
 
     return ( 
         <>
@@ -37,7 +35,7 @@ const Main = () => {
             </aside>
 
             <article className="main__article">
-                <ProductCard />
+                <ProductCard book = {book}/>
             </article>
         </main>
         <div className="article__btn">

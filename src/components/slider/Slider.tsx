@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 
+import Image from 'next/image';
+
 const Slider = ({autoSlide = false,
                 autoSliderInterval = 5000,
               }) => {
@@ -8,15 +10,15 @@ const Slider = ({autoSlide = false,
   const images = [
     {
               id: 1,
-              img: "./Vector.jpg",
+              img: "/Vector.jpg",
             },
             {
               id: 2,
-              img: "./Vector(1).jpg",
+              img: "/Vector(1).jpg",
             },
             {
               id: 3,
-              img: "./Vector(2).jpg",
+              img: "/Vector(2).jpg",
             },
   ];
 
@@ -38,13 +40,23 @@ const next = () => setSlideIndex((slideIndex) => (slideIndex === 3 ? 1 : slideIn
 }, []);
 
 
+
+
   return (
     <div className="main__slider">
       <section className="vystovka">
         <div className="result__slaider">
           {images.map((image, index) => (
             <div key={image.id} className={slideIndex === index +1 ? "slaide active-anim" : "slaide"}>
-              <img className="result__img" src={image.img} key={index}/>
+              <Image
+                className="result__img"
+                src={image.img}
+                key={index}
+                alt = "Изображение"
+                width={1200}
+                height={1}
+              />
+              {/* <img className="result__img" src={image.img} key={index}/> */}
             </div>
           ))}
         </div>

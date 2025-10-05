@@ -1,8 +1,17 @@
+import React, { useState } from "react";
 
 import Image from "next/image";
 import Link from 'next/link'
 
-const Layout = () => {
+const Layout = ({newBoock}) => {
+
+    const [searchBoock, setSearchBoock]  = useState('')
+    const [searchIcon, setSearchIcon]  = useState(false)
+    const [registrationIcon, setRegistrationIcon]  = useState(false)
+
+    const [email, setEmail]  = useState('')
+    const [password, setPassword]  = useState('')
+      
     return ( 
         <header className="header">
             <div className="header__logo">
@@ -30,26 +39,59 @@ const Layout = () => {
                 </ul>
             </nav>
             <div className="header__icon">
-                <Link href="/Profile">
-                    <img className="header__icon-form" src="/user.svg" alt=""/>
-                </Link>
-                <img className="header__icon-search" src="/search.svg" alt=""/>
+                <img className="header__icon-form" src="/user.svg" alt="user.svg"
+                    onClick={() => setRegistrationIcon(true)}
+                />
+
+                <img className= {searchIcon === true ? "header__icon-search none" : "header__icon-search"}
+                    onClick={() => setSearchIcon(true)}
+                    src="/search.svg" alt=""
+                />
+
+                <div className= {searchIcon === true ? "header__search activeBlock" : "header__search"}>
+                    <input className = "header__input-bocks"
+                        value={searchBoock}
+                        onChange={(e) => setSearchBoock(e.target.value)}
+                        type="text"
+                        placeholder="Поиск книг"
+                    />
+                    <button className= "header__choose-btn" onClick={() => newBoock(searchBoock)}>🔍</button>
+                </div>
                 
                 <div className="header__icon-number">
                     <Link className="header__icon-link" href="/Basket">
-                        <img className="header__icon-basket" src="/shop bag.svg" alt=""/>
+                        <img className="header__icon-basket" src="/shop bag.svg" alt="shop.svg"/>
                     </Link>
                     <span className="header__icon-quantity none">4</span>
                 </div>
+
             </div>
-            <div className="header__form none">
+            <div className= {registrationIcon === true ? "header__form" : "header__form none"}>
                 <h3 className="header__form-h">Log in</h3>
                 <form className="header__form-form" action="user" method="post">
                     <label className="header__form-email">Email</label>
-                    <input className="header__email-pole" name="username" type="email" placeholder="example.@mail.com"/>
+                    <input className="header__email-pole"
+                        value={email}
+                        onChange={(e) => setEmail(e.target.value)}
+                        name="username"
+                        type="email"
+                        placeholder="example.@mail.com"
+                    />
                     <label className="header__form-password">Password</label>
-                    <input className="header__password-pole" name="userage" type="password" placeholder="Password"/>
-                    <input className="header__form-btn" type="submit" value="LOG IN" />
+                    <input className="header__password-pole"
+                        value={password}
+                        onChange={(e) => setPassword(e.target.value)}
+                        name="userage"
+                        type="password"
+                        placeholder="Password"
+                    />
+                    <Link className="header__form-link" href="/Profile"> 
+                        <input className="header__form-btn"
+                            // onClick={() => validate(email, password)}
+                            type="submit"
+                            value="LOG IN"
+                        />
+                    </Link>
                 </form>
             </div>
         </header>

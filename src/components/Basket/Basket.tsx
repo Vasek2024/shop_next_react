@@ -11,7 +11,7 @@ const Basket = () => {
             <div className="basket__list">
 
                 <div className="basket__description">
-                    <img className="description__img" src= '/covers.jpg'></img>
+                    <img className="description__img" src= '/covers.jpg' alt="The weight of things"></img>
                     <div className="description__blok">
                         <h3 className="description__blok-title">The weight of things</h3>
                         <span className="description__blok-span">Marianne Fritz</span>
@@ -44,7 +44,7 @@ const Basket = () => {
 
             <div className="basket__list">
                 <div className="basket__description">
-                    <img className="description__img" src= '/c01f2c28b7204c3861a9e845ea0876d8.jpg'></img>
+                    <img className="description__img" src= '/c01f2c28b7204c3861a9e845ea0876d8.jpg' alt="The weight of things"></img>
                     <div className="description__blok">
                         <h3 className="description__blok-title">The weight of things</h3>
                         <span className="description__blok-span">Marianne Fritz</span>
@@ -77,7 +77,7 @@ const Basket = () => {
 
             <div className="basket__list">
                 <div className="basket__description">
-                    <img className="description__img" src= '/c01f2c28b7204c3861a9e845ea0876d8.jpg'></img>
+                    <img className="description__img" src= '/c01f2c28b7204c3861a9e845ea0876d8.jpg' alt="The weight of things"></img>
                     <div className="description__blok">
                         <h3 className="description__blok-title">The weight of things</h3>
                         <span className="description__blok-span">Marianne Fritz</span>
@@ -110,7 +110,7 @@ const Basket = () => {
 
             <div className="basket__list">
                 <div className="basket__description">
-                    <img className="description__img" src= '/c01f2c28b7204c3861a9e845ea0876d8.jpg'></img>
+                    <img className="description__img" src= '/c01f2c28b7204c3861a9e845ea0876d8.jpg' alt="The weight of things"></img>
                     <div className="description__blok">
                         <h3 className="description__blok-title">The weight of things</h3>
                         <span className="description__blok-span">Marianne Fritz</span>
@@ -143,7 +143,7 @@ const Basket = () => {
 
             <div className="basket__list">
                 <div className="basket__description">
-                    <img className="description__img" src= '/c01f2c28b7204c3861a9e845ea0876d8.jpg'></img>
+                    <img className="description__img" src= '/c01f2c28b7204c3861a9e845ea0876d8.jpg' alt="The weight of things"></img>
                     <div className="description__blok">
                         <h3 className="description__blok-title">The weight of things</h3>
                         <span className="description__blok-span">Marianne Fritz</span>
@@ -176,7 +176,7 @@ const Basket = () => {
 
             <div className="basket__list">
                 <div className="basket__description">
-                    <img className="description__img" src= '/c01f2c28b7204c3861a9e845ea0876d8.jpg'></img>
+                    <img className="description__img" src= '/c01f2c28b7204c3861a9e845ea0876d8.jpg' alt="The weight of things"></img>
                     <div className="description__blok">
                         <h3 className="description__blok-title">The weight of things</h3>
                         <span className="description__blok-span">Marianne Fritz</span>
